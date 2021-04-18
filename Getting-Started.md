@@ -1,3 +1,10 @@
+# Installation
+Install the package from nuget here: https://www.nuget.org/packages/Cirrus/
+```
+dotnet add package Cirrus
+```
+
+
 # Setup
 There's two different entry points into the library, manually creating an instance of the Cirrus class or using dependency injection and adding the `ICirrus` interface to your container.
 
