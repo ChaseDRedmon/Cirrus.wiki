@@ -8,7 +8,7 @@ dotnet add package Cirrus
 Since version 2 was released, the library must be added to a ServiceCollection, either by manually instantiating the ServiceCollection and adding it; or, by adding it to an existing DI container.
 
 ## DI Framework with IHostBuilder 
-First, create a connections.json file as seen below and place this in the root of your project.
+First, create a `connections.json` file as seen below and place this in the root of your project.
 
 ```
 {
