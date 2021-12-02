@@ -68,7 +68,7 @@ public class Example
 }
 ```
 
-2. Get the required server directly from the IHostBuilder's service collection after calling `CreateHostBuilder` from the above instructions
+2. Get the required service directly from IHostBuilder's ServiceCollection after calling `CreateHostBuilder` from the above instructions
 
 ```cs
 using var host = CreateHostBuilder().Build();
