@@ -48,7 +48,7 @@ Host.CreateDefaultBuilder()
     });
 ```
 
-And bam, you're done adding Cirrus to your DI Container; now, you just need to consume the library. This can be done one or two ways. 
+And bam, you're done adding Cirrus to your DI Container; now, you just need to consume the library. This can be done one of two ways. 
 
 1. Create a class that has the `ICirrusWrapper`, `ICirrusRestWrapper`, or the `ICirrusRealtime` wrapper injected into it.
 
