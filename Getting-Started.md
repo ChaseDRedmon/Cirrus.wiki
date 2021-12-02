@@ -1,9 +1,11 @@
+# Cirrus v2.X - Getting Started
+If you are using Cirrus v2.X, find the updated getting started page [here](https://github.com/ChaseDRedmon/Cirrus/wiki/Getting-started-with-Cirrus-v2.X.X)
+
 # Installation
 Install the package from nuget here: https://www.nuget.org/packages/Cirrus/
 ```
-dotnet add package Cirrus
+dotnet add package Cirrus --version 1.1.0
 ```
-
 
 # Setup
 There's two different entry points into the library, manually creating an instance of the Cirrus class or using dependency injection and adding the `ICirrus` interface to your container.
