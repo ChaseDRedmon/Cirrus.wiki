@@ -1,5 +1,9 @@
-# Cirrus v2.X - Getting Started
+### Cirrus v2.X - Getting Started
 If you are using Cirrus v2.X, find the updated getting started page [here](https://github.com/ChaseDRedmon/Cirrus/wiki/Getting-started-with-Cirrus-v2.X.X)
+
+
+***
+
 
 # Installation
 Install the package from nuget here: https://www.nuget.org/packages/Cirrus/
