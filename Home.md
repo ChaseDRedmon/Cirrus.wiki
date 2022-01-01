@@ -165,5 +165,9 @@ For checking if data exists for a weather station on a particular date:
 |"dewPoint8"|DewPointFahrenheit8|double?|
 |"dewPoint9"|DewPointFahrenheit9|double?|
 |"dewPoint10"|DewPointFahrenheit10|double?|
+|"lightning_day"|LightningStrikesPerDay|int?|
+|"lightning_hour"|LightningStrikesPerHours|int?|
+|"lightning_time"|LastLightningStrikeTime|DateTimeOffset?|
+|"lightning_distance"|LightningStrikeDistance|double?|
 |"macAddress"|MacAddress|string?|
 
